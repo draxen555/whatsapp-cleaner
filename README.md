@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://github.com/draxen555/whatsapp-cleaner/releases/latest"><img src="https://img.shields.io/github/v/release/draxen555/whatsapp-cleaner?label=release&color=128C7E" alt="Release"></a>
   <a href="https://github.com/draxen555/whatsapp-cleaner/releases"><img src="https://img.shields.io/github/downloads/draxen555/whatsapp-cleaner/total?label=downloads&color=25D366" alt="Downloads"></a>
+  <a href="https://github.com/draxen555/whatsapp-cleaner/stargazers"><img src="https://img.shields.io/github/stars/draxen555/whatsapp-cleaner?color=128C7E" alt="Stars"></a>
   <img src="https://img.shields.io/badge/Android-8%2B-128C7E" alt="Android 8+">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-proprietary-555555" alt="License"></a>
 </p>
@@ -84,7 +85,7 @@ Questions, ideas, or bug reports: join the Projects Lounge Discord at <https://d
 
 ## Support
 
-WhatsApp Cleaner is free. If it helps you, consider supporting it:
+WhatsApp Cleaner is free. If it helps you, star this repository and consider supporting it:
 
 <p>
   <a href="https://tako.id/draxen"><img src="assets/tako.png" width="48" alt="Tako"></a>
